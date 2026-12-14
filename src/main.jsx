@@ -166,7 +166,11 @@ function ProjectView({ project }) {
 }
 
 function CareerView() {
+<<<<<<< HEAD
   return <article className="view career-view"><div className="readme-overline"><span>career.log</span><span>02 / HISTORY</span></div><p className="mini-label">$ git log --career</p><h1>Work history<span>.</span></h1><p className="career-intro">Two roles, with the latest first. A Git-inspired view of my work history.</p><div className="git-timeline">{jobs.map((job,index) => <div className="timeline-row" key={job.company}><div className={`timeline-rail ${job.head ? 'timeline-current' : ''}`}><i/></div><div className="timeline-content"><div><span className={job.head ? 'current-pill' : 'past-pill'}>{job.head ? 'CURRENT' : 'PREVIOUS'}</span><time>{job.date}</time></div><h2>{job.role}</h2><p>{job.company}</p></div><span className="timeline-index">0{index+1}</span></div>)}</div><div className="career-note"><span>↳</span> Project dates are not listed in the resume, so projects are shown separately in the explorer.</div></article>
+=======
+  return <article className="view career-view"><div className="readme-overline"><span>career.log</span><span>02 / HISTORY</span></div><p className="mini-label">$ git log --career --reverse</p><h1>Work history<span>.</span></h1><p className="career-intro">Two roles, in chronological order. A Git-inspired view of my work history.</p><div className="git-timeline">{jobs.slice().reverse().map((job,index) => <div className="timeline-row" key={job.company}><div className={`timeline-rail ${job.head ? 'timeline-current' : ''}`}><i/></div><div className="timeline-content"><div><span className={job.head ? 'current-pill' : 'past-pill'}>{job.head ? 'CURRENT' : 'PREVIOUS'}</span><time>{job.date}</time></div><h2>{job.role}</h2><p>{job.company}</p></div><span className="timeline-index">0{index+1}</span></div>)}</div><div className="career-note"><span>↳</span> Project dates are not listed in the resume, so projects are shown separately in the explorer.</div></article>
+>>>>>>> 40041cef251fb1d0f79d72d8224cbaba6b155e4b
 }
 
 function DataView({ activeEntity, setActiveEntity }) {
