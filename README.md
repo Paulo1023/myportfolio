@@ -36,6 +36,6 @@ This repo includes a GitHub Actions workflow that builds the site for pull reque
 
 Vercel's Hobby plan is free for personal projects. See [Vercel's current plan details](https://vercel.com/docs/plans/hobby).
 
-## Customize
+## Portfolio content
 
-Update the sample name, bio, project details, social links, and email in `src/main.jsx`, along with the page title and description in `index.html`.
+The portfolio content is based on Paulo Guevarra's resume. Update work history, projects, skills, and contact details in `src/main.jsx`, along with the page title and description in `index.html`.
